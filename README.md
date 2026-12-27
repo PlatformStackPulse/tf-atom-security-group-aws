@@ -23,7 +23,7 @@ Terraform atom that creates a single AWS Security Group (a VPC network firewall)
 
 ```hcl
 module "security_group" {
-  source = "git::https://github.com/PlatformStackPulse/tf-atom-security-group-aws.git?ref=v1.0.0"
+  source = "git::https://github.com/PlatformStackPulse/tf-atom-security-group-aws.git?ref=v1.2.1"
 
   # tf-label identity
   namespace = "eg"
